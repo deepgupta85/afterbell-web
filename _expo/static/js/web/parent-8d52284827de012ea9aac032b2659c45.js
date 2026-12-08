@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return o}});var n=r(d[0]),t=r(d[1]);function o(){return(0,t.jsx)(n.ComingSoon,{title:"Parent dashboard",next:"Adding children and searching for teachers is being built next."})}},768,[778,6]);
